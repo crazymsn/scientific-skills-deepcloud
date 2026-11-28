@@ -1,6 +1,64 @@
 # Scientific Skills DeepCloud
 
-A curated collection of **198 Agent Skills** for scientific research, data analysis, bioinformatics, chemistry, finance, and more. Each skill is a self-contained folder with a SKILL.md manifest plus references, scripts, templates, and assets.
+面向科研与数据分析的 **198 个 Agent Skills**，涵盖生物信息学、化学、物理、金融等领域。每个技能都有独立目录及 `SKILL.md`，并按需附带参考资料、脚本、模板和其他资源。
+
+[在 DeepLab 中安装技能](#在-deeplab-中安装技能) · [一次性下载全部 198 个技能](#一次性下载全部-198-个技能) · [技能索引](#skill-index) · [联系我们](#联系我们)
+
+## 关于 DeepCloud
+
+深度云创科技（DeepCloud）维护 [Agent Link](https://github.com/crazymsn/Agent-Link)。Agent Link 是统一的 AI Agent 桌面应用和本地网关，可集中配置多个 AI 编程智能体、模型提供商、订阅账号和本地模型。这个仓库提供的是可供 DeepLab 从 GitHub 引入的科研技能合集。
+
+## 在 DeepLab 中安装技能
+
+1. 打开 DeepLab，在左侧点击 **实验室**，选择上方的 **技能** 标签。
+2. 点击右侧的 **＋ 添加技能**。如果弹窗显示 **安装到** 的可选目标，先确认目标。
+3. 在右侧 **从 GitHub 引入** 中粘贴以下仓库地址（不要填到左侧的技能市场搜索框）：
+
+   ```text
+   https://github.com/crazymsn/scientific-skills-deepcloud
+   ```
+
+4. 点击 **拉取**，等待候选技能出现。列表可以向下滚动；刚显示的前几张卡片不代表仓库只有这几个技能。
+5. 找到需要的技能，点击卡片右侧的 **安装**。回到 **实验室 → 技能 → 已安装**，按名称确认安装结果。
+
+**拉取不是安装。** 截图所示版本的「拉取」用于发现技能，安装操作在各技能卡片上。若列表未显示全部技能，或想一次取得全部目录，请用下方的 Git 或 ZIP 方法。仓库下载不会自动把技能注册到 DeepLab；也不要把整仓 ZIP 当作已经验证可批量导入的 DeepLab 技能包。
+
+## 一次性下载全部 198 个技能
+
+任选一种方式，无需逐项下载。两种方式均包含完整的技能目录及其中的附件，而不只是 `SKILL.md`。
+
+- **不需要 Git：** [下载 GitHub ZIP](https://github.com/crazymsn/scientific-skills-deepcloud/archive/refs/heads/main.zip)，解压后打开 `scientific-skills-deepcloud-main/skills/`。
+- **使用 Git：** 在终端执行下列命令。下载完成后，所有技能位于 `scientific-skills-deepcloud/skills/`。
+
+  ```sh
+  git clone --depth 1 https://github.com/crazymsn/scientific-skills-deepcloud.git
+  ```
+
+可在解压目录或克隆目录下统计技能数，当前版本应得到 `198`：
+
+**Windows PowerShell**
+
+```powershell
+(Get-ChildItem -Path skills -Directory | Where-Object {
+    Test-Path -LiteralPath (Join-Path $_.FullName 'SKILL.md') -PathType Leaf
+} | Measure-Object).Count
+```
+
+**macOS / Linux**
+
+```sh
+for manifest in skills/*/SKILL.md; do
+  if [ -f "$manifest" ]; then printf '%s\n' "$manifest"; fi
+done | wc -l
+```
+
+下载不等于启用技能，也不会安装其运行依赖。启用前请查看各目录中的 `SKILL.md`，按需检查脚本和依赖。
+
+## 联系我们
+
+如需产品支持、个人或企业智能体部署协助，或洽谈商务合作，请扫描二维码联系深度云创科技（DeepCloud）。
+
+<img src="assets/contact-qr.png" width="220" alt="DeepCloud 联系二维码">
 
 ## Repository Structure
 
@@ -15,12 +73,14 @@ skills/
 
 ## Installation
 
-Clone the repository and copy the skills you need into your agent skills directory:
+如果使用支持 `~/.claude/skills/` 的客户端，可以从克隆目录中手动复制单个技能。例如，在 macOS / Linux 上安装 `aeon`：
 
-```bash
-git clone https://github.com/crazymsn/scientific-skills-deepcloud.git
-cp -r scientific-skills-deepcloud/skills/<skill-name> ~/.claude/skills/
+```sh
+mkdir -p "$HOME/.claude/skills"
+cp -R scientific-skills-deepcloud/skills/aeon "$HOME/.claude/skills/"
 ```
+
+这不是 DeepLab 的安装路径。复制前请检查是否已有同名技能，避免覆盖自定义内容。
 
 ## Skill Index
 
