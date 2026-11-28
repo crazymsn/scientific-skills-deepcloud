@@ -1,40 +1,71 @@
+<div align="center">
+
+<img src="assets/deepcloud.jpg" width="112" alt="DeepCloud 公司标志">
+
 # Scientific Skills DeepCloud
 
-面向科研与数据分析的 **198 个 Agent Skills**，涵盖生物信息学、化学、物理、金融等领域。每个技能都有独立目录及 `SKILL.md`，并按需附带参考资料、脚本、模板和其他资源。
+### DeepCloud 科研技能库 · 198 个 Agent Skills
 
-[在 DeepLab 中安装技能](#在-deeplab-中安装技能) · [一次性下载全部 198 个技能](#一次性下载全部-198-个技能) · [技能索引](#skill-index) · [联系我们](#联系我们)
+为 DeepLab 用户和兼容 Agent Skills 的智能体提供可按需使用的科研技能，涵盖文献检索、数据分析、生物信息学、化学及更多领域。
 
-## 关于 DeepCloud
+**[DeepLab 图文教程](#在-deeplab-中安装技能)** &nbsp;·&nbsp; **[全量下载](#一次性下载全部-198-个技能)** &nbsp;·&nbsp; **[技能索引](#skill-index)** &nbsp;·&nbsp; **[联系我们](#联系我们)**
 
-深度云创科技（DeepCloud）维护 [Agent Link](https://github.com/crazymsn/Agent-Link)。Agent Link 是统一的 AI Agent 桌面应用和本地网关，可集中配置多个 AI 编程智能体、模型提供商、订阅账号和本地模型。这个仓库提供的是可供 DeepLab 从 GitHub 引入的科研技能合集。
+[Apache License 2.0](LICENSE) &nbsp;·&nbsp; [DeepCloud / Agent Link](https://github.com/crazymsn/Agent-Link)
+
+</div>
+
+## 快速开始
+
+| 你想做什么 | 从哪里开始 |
+| --- | --- |
+| 在 DeepLab 里找并安装某一项 | [在 DeepLab 中安装技能](#在-deeplab-中安装技能) |
+| 让其他智能体读取技能，或把 198 个技能下载到本地 | [一次性下载全部 198 个技能](#一次性下载全部-198-个技能) · [智能体使用指南](#智能体使用指南) |
+| GitHub 拉取列表只到 `canvas-design` | [排查只显示前 20 项](#排查只显示前-20-项) |
 
 ## 在 DeepLab 中安装技能
 
-1. 打开 DeepLab，在左侧点击 **实验室**，选择上方的 **技能** 标签。
-2. 点击右侧的 **＋ 添加技能**。如果弹窗显示 **安装到** 的可选目标，先确认目标。
-3. 在右侧 **从 GitHub 引入** 中粘贴以下仓库地址（不要填到左侧的技能市场搜索框）：
+### 1. 打开「添加技能」
 
-   ```text
-   https://github.com/crazymsn/scientific-skills-deepcloud
-   ```
+在 DeepLab 左侧点击 **实验室**，选择上方的 **技能** 标签，再点击右侧的 **＋ 添加技能**。
 
-4. 点击 **拉取**，等待候选技能出现。列表可以向下滚动；刚显示的前几张卡片不代表仓库只有这几个技能。
-5. 找到需要的技能，点击卡片右侧的 **安装**。返回技能页后，可选择左侧列表的 **已安装**，按名称确认安装结果。
+![DeepLab 实验室的技能页：左侧是实验室入口，右上角是添加技能按钮](assets/deeplab-lab-skills.png)
 
-**拉取不是安装。** 「拉取」用于发现技能。如果你的界面只有各卡片上的「安装」按钮，就需要逐项安装。若列表未显示全部技能，或想一次取得全部目录，请用下方的 Git 或 ZIP 方法。仓库下载不会自动把技能注册到 DeepLab；整仓 ZIP 也未验证能作为 DeepLab 技能包批量导入。
+### 2. 从 GitHub 拉取
+
+如果弹窗提供 **安装到** 选项，先确认目标。在右侧 **从 GitHub 引入** 粘贴下面的仓库地址，然后点击 **拉取**。不要将地址填入左侧的技能市场搜索框。
+
+```text
+https://github.com/crazymsn/scientific-skills-deepcloud
+```
+
+![DeepLab 添加技能弹窗：右侧输入 GitHub 仓库地址并拉取，结果卡片各有安装按钮](assets/deeplab-github-import.png)
+
+### 3. 安装并确认
+
+在右侧结果列表中滚动，找到需要的技能，点击该卡片的 **安装**。返回 **实验室 → 技能** 后，选择左侧的 **已安装**，按名称确认。
+
+**「拉取」会查找候选技能，但不会安装。** 如果结果卡片只有各自的「安装」按钮，就需要逐项安装。
+
+### 排查只显示前 20 项
+
+如果右侧列表滚动到底，最后一项是 [`canvas-design`](skills/canvas-design/SKILL.md)，这是本仓库按名称排序的第 20 项。第 21 项是 [`cbioportal-database`](skills/cbioportal-database/SKILL.md)。GitHub 目录接口和文件树均可列出全部 198 项；如果 DeepLab 仍只显示前 20 项，不要把该列表当成完整索引。
+
+可先用下面的 Git 或 ZIP 方法一次取得完整目录。若要反馈客户端问题，请通过[联系我们](#联系我们)提供 DeepLab 版本、最后一项的名称，以及可用的脱敏错误日志。请勿提供 API 令牌。
 
 ## 一次性下载全部 198 个技能
 
-任选一种方式，无需逐项下载。两种方式均包含完整的技能目录及其中的附件，而不只是 `SKILL.md`。
+两种方式都包含完整的技能目录及附件，不只是 `SKILL.md`。
 
 - **不需要 Git：** [下载 GitHub ZIP](https://github.com/crazymsn/scientific-skills-deepcloud/archive/refs/heads/main.zip)，解压后打开 `scientific-skills-deepcloud-main/skills/`。
-- **使用 Git：** 在终端执行下列命令。下载完成后，所有技能位于 `scientific-skills-deepcloud/skills/`。
+- **使用 Git：** 在终端运行以下命令。下载完成后，所有技能位于 `scientific-skills-deepcloud/skills/`。
 
   ```sh
   git clone --depth 1 https://github.com/crazymsn/scientific-skills-deepcloud.git
   ```
 
-可在解压目录或克隆目录下统计技能数，当前版本应得到 `198`：
+**下载不等于安装。** 整仓 ZIP 是下载包，尚未验证能通过 DeepLab 的「上传技能包」一次安装全量技能。
+
+进入解压目录或克隆目录，运行以下命令验证当前合集有 `198` 个技能：
 
 **Windows PowerShell**
 
@@ -52,13 +83,11 @@ for manifest in skills/*/SKILL.md; do
 done | wc -l
 ```
 
-下载不等于启用技能，也不会安装其运行依赖。启用前请查看各目录中的 `SKILL.md`，按需检查脚本和依赖。
+## 智能体使用指南
 
-## 联系我们
-
-如需产品支持、个人或企业智能体部署协助，或洽谈商务合作，请扫描二维码联系深度云创科技（DeepCloud）。
-
-<img src="assets/contact-qr.png" width="220" alt="DeepCloud 联系二维码">
+1. 用 Git 或 ZIP 获取完整仓库。不要用 DeepLab 的拉取预览作为索引；可用下方的 [Skill Index](#skill-index) 或枚举 `skills/*/SKILL.md`。
+2. 按当前任务选择技能，先阅读该目录的 `SKILL.md`，再按需读取同目录的 `references/`、`scripts/` 和 `assets/`。如果要安装，请保留整个技能目录，否则引用的附件可能丢失。
+3. 使用目标客户端支持的导入方法或技能目录。下载不会自动启用技能或安装运行依赖；运行脚本前请检查其代码与依赖。
 
 ## Repository Structure
 
@@ -81,6 +110,16 @@ cp -R scientific-skills-deepcloud/skills/aeon "$HOME/.claude/skills/"
 ```
 
 这不是 DeepLab 的安装路径。复制前请检查是否已有同名技能，避免覆盖自定义内容。
+
+## 关于 DeepCloud
+
+深度云创科技（DeepCloud）维护 [Agent Link](https://github.com/crazymsn/Agent-Link)。Agent Link 是统一的 AI Agent 桌面应用和本地网关，可集中配置多个 AI 编程智能体、模型提供商、订阅账号和本地模型。本仓库发布科研技能合集，不是 DeepLab 客户端下载页。
+
+## 联系我们
+
+如需产品支持、个人或企业智能体部署协助，或洽谈商务合作，请扫描二维码联系深度云创科技（DeepCloud）。
+
+<img src="assets/contact-qr.png" width="220" alt="DeepCloud 联系二维码">
 
 ## Skill Index
 
@@ -287,4 +326,4 @@ cp -R scientific-skills-deepcloud/skills/aeon "$HOME/.claude/skills/"
 
 ## License
 
-See [LICENSE](LICENSE).
+本仓库采用 [Apache License 2.0](LICENSE)。
